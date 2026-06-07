@@ -1,8 +1,8 @@
-import Image from 'next/image'
-import React from 'react'
+import Image from "next/image";
+import React from "react";
 
 const Slider1 = () => {
   return <></>;
-}
+};
 
-export default Slider1
+export default Slider1;

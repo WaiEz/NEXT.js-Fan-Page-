@@ -1,11 +1,19 @@
-'use client';
+"use client";
 
-import { useState } from 'react';
-import Link from 'next/link';
+import { useState } from "react";
+import Link from "next/link";
 
 function MenuIcon(props) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      {...props}
+    >
       <path d="M4 6h16" />
       <path d="M4 12h16" />
       <path d="M4 18h16" />
@@ -15,7 +23,15 @@ function MenuIcon(props) {
 
 function CloseIcon(props) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      {...props}
+    >
       <path d="M18 6 6 18" />
       <path d="M6 6 18 18" />
     </svg>
@@ -24,30 +40,38 @@ function CloseIcon(props) {
 
 function ChevronDownIcon(props) {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      {...props}
+    >
       <path d="m6 9 6 6 6-6" />
     </svg>
   );
 }
 
 const menuItems = [
-  { title: 'Home', url: '/' },
-  { title: 'About', url: '/about' },
-  { title: 'Notes', url: '/notes' },
-  { title: 'Gallery', url: '/gallery' },
+  { title: "Home", url: "/" },
+  { title: "About", url: "/about" },
+  { title: "Notes", url: "/notes" },
+  { title: "Gallery", url: "/gallery" },
 ];
 
 const crewItems = [
-  { title: 'CHOPPER', url: '/crews/chopper' },
-  { title: 'BROOK', url: '/crews/brook' },
-  { title: 'FRANKY', url: '/crews/franky' },
-  { title: 'JINBE', url: '/crews/jinbe' },
-  { title: 'LUFFY', url: '/crews/luffy' },
-  { title: 'NAMI', url: '/crews/nami' },
-  { title: 'ROBIN', url: '/crews/robin' },
-  { title: 'SANJI', url: '/crews/sanji' },
-  { title: 'USSOP', url: '/crews/ussop' },
-  { title: 'ZORO', url: '/crews/zoro' },
+  { title: "CHOPPER", url: "/crews/chopper" },
+  { title: "BROOK", url: "/crews/brook" },
+  { title: "FRANKY", url: "/crews/franky" },
+  { title: "JINBE", url: "/crews/jinbe" },
+  { title: "LUFFY", url: "/crews/luffy" },
+  { title: "NAMI", url: "/crews/nami" },
+  { title: "ROBIN", url: "/crews/robin" },
+  { title: "SANJI", url: "/crews/sanji" },
+  { title: "USSOP", url: "/crews/ussop" },
+  { title: "ZORO", url: "/crews/zoro" },
 ];
 
 export default function Header() {
@@ -88,11 +112,18 @@ export default function Header() {
               </button>
 
               {isCrewOpen && (
-                <div id="crew-menu" className="absolute right-0 top-8 z-20 w-40 rounded bg-white p-3 text-black shadow-2xl">
+                <div
+                  id="crew-menu"
+                  className="absolute right-0 top-8 z-20 w-40 rounded bg-white p-3 text-black shadow-2xl"
+                >
                   <ul className="flex flex-col gap-2">
                     {crewItems.map((item) => (
                       <li key={item.url}>
-                        <Link href={item.url} className="block hover:text-gray-500" onClick={closeMenus}>
+                        <Link
+                          href={item.url}
+                          className="block hover:text-gray-500"
+                          onClick={closeMenus}
+                        >
                           {item.title}
                         </Link>
                       </li>
@@ -108,7 +139,7 @@ export default function Header() {
           type="button"
           className="sm:hidden"
           onClick={() => setIsMenuOpen((open) => !open)}
-          aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+          aria-label={isMenuOpen ? "Close menu" : "Open menu"}
           aria-expanded={isMenuOpen}
         >
           {isMenuOpen ? (
@@ -125,7 +156,11 @@ export default function Header() {
             <ul className="flex flex-col items-center gap-4">
               {menuItems.map((item) => (
                 <li key={item.url}>
-                  <Link href={item.url} className="text-black hover:text-gray-500" onClick={closeMenus}>
+                  <Link
+                    href={item.url}
+                    className="text-black hover:text-gray-500"
+                    onClick={closeMenus}
+                  >
                     {item.title}
                   </Link>
                 </li>
@@ -144,9 +179,17 @@ export default function Header() {
               </button>
 
               {isCrewOpen && (
-                <div id="crew-menu-mobile" className="mt-2 flex w-full flex-col items-center gap-3">
+                <div
+                  id="crew-menu-mobile"
+                  className="mt-2 flex w-full flex-col items-center gap-3"
+                >
                   {crewItems.map((item) => (
-                    <Link key={item.url} href={item.url} className="text-black hover:text-gray-500" onClick={closeMenus}>
+                    <Link
+                      key={item.url}
+                      href={item.url}
+                      className="text-black hover:text-gray-500"
+                      onClick={closeMenus}
+                    >
                       {item.title}
                     </Link>
                   ))}

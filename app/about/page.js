@@ -7,11 +7,18 @@ export default function About() {
       </h1>
       <div>
         <p>
-          The One Piece Straw Hats are a pirate crew led by Monkey D. Luffy, who dreams of becoming the Pirate King. Each member has a unique role and dream. Roronoa Zoro is the swordsman aiming to be the world’s strongest swordsman, while Nami is the navigator who wants to map the entire world. Usopp is the sniper known for his creativity and bravery, and Sanji is the cook searching for the All Blue.
-          
-
-          Tony Tony Chopper serves as the doctor, Nico Robin is the archaeologist seeking the true history, and Franky is the shipwright who built their ship. Brook is the musician with a cheerful spirit, while Jinbe is the helmsman known for wisdom and strength. Together, the Straw Hats travel across the seas, face powerful enemies, and share a strong bond of friendship and adventure.
-          
+          The One Piece Straw Hats are a pirate crew led by Monkey D. Luffy, who
+          dreams of becoming the Pirate King. Each member has a unique role and
+          dream. Roronoa Zoro is the swordsman aiming to be the world’s
+          strongest swordsman, while Nami is the navigator who wants to map the
+          entire world. Usopp is the sniper known for his creativity and
+          bravery, and Sanji is the cook searching for the All Blue. Tony Tony
+          Chopper serves as the doctor, Nico Robin is the archaeologist seeking
+          the true history, and Franky is the shipwright who built their ship.
+          Brook is the musician with a cheerful spirit, while Jinbe is the
+          helmsman known for wisdom and strength. Together, the Straw Hats
+          travel across the seas, face powerful enemies, and share a strong bond
+          of friendship and adventure.
         </p>
 
         <div>
