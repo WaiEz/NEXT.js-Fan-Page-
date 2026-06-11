@@ -1,6 +1,6 @@
 import "./globals.css";
 import Header from "@/components/header";
-import Slider1 from "@/components/slider1";
+import Footer from "@/components/footer";
 
 export const metadata = {
   title: "Straw Hat Pirates",
@@ -12,8 +12,10 @@ export default function RootLayout({ children }) {
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col">
         <Header />
-        <Slider1 />
+
         {children}
+
+        <Footer />
       </body>
     </html>
   );

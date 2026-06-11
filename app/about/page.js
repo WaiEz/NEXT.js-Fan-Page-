@@ -1,7 +1,7 @@
 import Image from "next/image";
 export default function About() {
   return (
-    <div className="p-8 max-w-5xl mx-auto rounded-lg shadow-lg mb-12 bg-red-500 mt-11">
+    <div className="p-8 max-w-5xl mx-auto rounded-lg shadow-lg mb-4 bg-red-500 mt-11">
       <h1 className="font-bold text-4xl flex items-center justify-center mb-12 text-amber-100">
         About Straw Hats
       </h1>

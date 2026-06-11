@@ -17,6 +17,36 @@ const galleryItems = [
     title: "Blackbeard",
     description: "Ambitious pirate with a dark crew",
   },
+    {
+    src: "/photos/akainu.jpg",
+    title: "Sakazuki Akainu",
+    description: "The iron‑fisted Marine who enforces absolute order.",
+  },
+  {
+    src: "/photos/katakuri.jpg",
+    title: "Katakuri",
+    description: "The undefeated son who guards Big Mom’s empire",
+  },
+  {
+    src: "/photos/enel.jpg",
+    title: "Enel",
+    description: "A tyrant who rules with divine lightning.",
+  },
+  {
+    src: "/photos/crocodile.jpg",
+    title: "Crocodile",
+    description: "A cunning warlord with a thirst for power.",
+  },
+  {
+    src: "/photos/bigmom.jpg",
+    title: "Bigmom",
+    description: "A gluttonous emperor who rules through fear and chaos.",
+  },
+   {
+    src: "/photos/imu.jpg",
+    title: "Imu Sama",
+    description: "A mysterious ruler hidden behind the throne of power.",
+  },
 ];
 
 const page = () => {

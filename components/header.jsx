@@ -57,6 +57,7 @@ function ChevronDownIcon(props) {
 const menuItems = [
   { title: "Home", url: "/" },
   { title: "About", url: "/about" },
+  { title: "Admirals", url: "/admirals" },
   { title: "Notes", url: "/notes" },
   { title: "Gallery", url: "/gallery" },
 ];

@@ -2,6 +2,7 @@ import Image from "next/image";
 
 export default function Home() {
   return (
+    <main className="min-h-screen flex items-center justify-center bg-gray-100 p-4">
     <div className="flex flex-col items-center justify-center min-h-screen py-2">
       <div>
         {/* This is the main heading shown on the home page. */}
@@ -19,5 +20,6 @@ export default function Home() {
         </div>
       </div>
     </div>
+    </main>
   );
 }
